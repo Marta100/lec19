@@ -1,0 +1,19 @@
+{
+  "name": "lec19",
+  "version": "1.0.0",
+  "description": "",
+  "main": "davaleba19.js",
+  "scripts": {
+    "start": "node --watch davaleba19.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.4"
+  }
+}
